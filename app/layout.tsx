@@ -19,8 +19,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Frontend Engineer Portfolio",
-  description: "Portfolio of a Senior Frontend Engineer",
+  title: "Elton Souza | Software Engineer",
+  description:
+    "Portfolio of Elton Souza, a Software Engineer focused on Front-end, scalability and performance.",
 };
 
 export default function RootLayout({
