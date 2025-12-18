@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0f172a; /* azul escuro / quase preto */
+  --color-secondary: #020617; /* azul muito escuro */
+  --color-primary: #22d3ee; /* ciano vibrante */
+  --color-accent: #a78bfa; /* roxo suave */
+  --color-text: #e5e7eb; /* cinza claro */
+  --color-text-secondary: #94a3b8; /* cinza azulado */
+
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-space-grotesk);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
