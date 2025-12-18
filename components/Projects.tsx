@@ -66,6 +66,28 @@ export default function Projects() {
                   ))}
                 </div>
 
+                {project.problem && (
+                  <div className="mb-4">
+                    <h4 className="text-sm font-bold text-accent mb-1">
+                      Problem:
+                    </h4>
+                    <p className="text-text-secondary text-sm">
+                      {project.problem}
+                    </p>
+                  </div>
+                )}
+
+                {project.solution && (
+                  <div className="mb-6">
+                    <h4 className="text-sm font-bold text-primary mb-1">
+                      Solution:
+                    </h4>
+                    <p className="text-text-secondary text-sm">
+                      {project.solution}
+                    </p>
+                  </div>
+                )}
+
                 <div className="flex items-center gap-4 mt-auto">
                   {project.github && (
                     <Link

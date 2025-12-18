@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { Check } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { dictionary } from "@/data/locales";
 
@@ -71,7 +72,7 @@ export default function Stack() {
                     key={item}
                     className="flex items-center gap-2 text-text-secondary hover:text-text transition-colors"
                   >
-                    <div className="w-1.5 h-1.5 rounded-full bg-accent/50" />
+                    <Check size={14} className="text-accent" />
                     {item}
                   </li>
                 ))}

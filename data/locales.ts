@@ -14,6 +14,7 @@ export const dictionary = {
       role: "Engenheiro de Software focado em Front-end",
       description:
         "Construo aplicações web escaláveis, performáticas e com excelente experiência do usuário. Atualmente atuo no Mercado Livre.",
+      tagline: "React & Next.js focado em performance e escalabilidade",
       viewProjects: "Ver Projetos",
       contactMe: "Entrar em contato",
     },
@@ -22,6 +23,7 @@ export const dictionary = {
       me: "Mim",
       description1:
         "Sou Engenheiro de Software com experiência no desenvolvimento de aplicações web orientadas a produto e de alta escala. Trabalho atualmente no Mercado Livre, contribuindo para plataformas utilizadas por milhares de usuários.",
+      bio: "Comecei minha jornada desenvolvendo interfaces simples e logo me apaixonei pelo ecossistema React. Desde então, tenho me dedicado a criar experiências de usuário fluídas e performáticas, atuando em projetos que impactam milhares de pessoas.",
       description2:
         "Gosto de transformar problemas complexos em soluções simples, com foco em performance, qualidade de código e colaboração. Tenho um perfil alegre e comunicativo, acredito em ambientes colaborativos e em evoluir produtos com responsabilidade técnica.",
       cards: {
@@ -45,6 +47,8 @@ export const dictionary = {
     experience: {
       title: "Experiência",
       professional: "Profissional",
+      readMore: "Ver descrição",
+      readLess: "Ocultar descrição",
       items: [
         {
           company: "Mercado Livre",
@@ -117,11 +121,16 @@ export const dictionary = {
       viewAll: "Ver todos os projetos no GitHub",
       code: "Código",
       demo: "Live Demo",
+      readCaseStudy: "Ver detalhes",
       items: [
         {
           title: "YourStats Spotify",
           description:
             "Visualização de estatísticas do Spotify: artistas e músicas mais ouvidas, playlists salvas e rankings personalizados. Requer login com conta Spotify.",
+          problem:
+            "Acesso limitado a estatísticas detalhadas no app nativo do Spotify.",
+          solution:
+            "Dashboard interativo utilizando a API oficial para visualização de dados.",
           tech: ["Next.js", "TypeScript", "Spotify API", "Tailwind CSS"],
           github: "https://github.com/notlesz/yourStats-Spotify",
           demo: "https://your-stats-spotify.vercel.app",
@@ -131,6 +140,9 @@ export const dictionary = {
           title: "Flow Carousel",
           description:
             "Biblioteca React de carrossel de alta performance, leve (~18kb), responsiva e acessível. Suporte a gestos, navegação por teclado e zero layout shifts.",
+          problem:
+            "Carrosséis existentes eram pesados ou tinham problemas de CLS (Layout Shift).",
+          solution: "Solução leve (~18kb), acessível e com performance nativa.",
           tech: ["React", "TypeScript", "SCSS", "NPM Package"],
           github: "https://github.com/notlesz/flow-carousel",
           demo: "https://flow-carousel.vercel.app",
@@ -192,6 +204,7 @@ export const dictionary = {
       role: "Software Engineer focused on Front-end",
       description:
         "I build scalable, high-performance web applications with excellent user experience. Currently working at Mercado Livre.",
+      tagline: "React & Next.js focused on performance and scalability",
       viewProjects: "View Projects",
       contactMe: "Contact Me",
     },
@@ -200,6 +213,7 @@ export const dictionary = {
       me: "Me",
       description1:
         "I am a Software Engineer with experience in product-oriented and high-scale web application development. Currently working at Mercado Livre, contributing to platforms used by thousands of users.",
+      bio: "I started my journey developing simple interfaces and soon fell in love with the React ecosystem. Since then, I have dedicated myself to creating fluid and performant user experiences, working on projects that impact thousands of people.",
       description2:
         "I like transforming complex problems into simple solutions, focusing on performance, code quality, and collaboration. I have a cheerful and communicative profile, I believe in collaborative environments and evolving products with technical responsibility.",
       cards: {
@@ -223,6 +237,8 @@ export const dictionary = {
     experience: {
       title: "Professional",
       professional: "Experience",
+      readMore: "View description",
+      readLess: "Hide description",
       items: [
         {
           company: "Mercado Livre",
@@ -295,11 +311,16 @@ export const dictionary = {
       viewAll: "View all projects on GitHub",
       code: "Code",
       demo: "Live Demo",
+      readCaseStudy: "View details",
       items: [
         {
           title: "YourStats Spotify",
           description:
             "View your Spotify statistics: top artists, top tracks, saved playlists, and custom rankings. Secure login with your Spotify account.",
+          problem:
+            "Limited access to detailed statistics in the native Spotify app.",
+          solution:
+            "Interactive dashboard using the official API for data visualization.",
           tech: ["Next.js", "TypeScript", "Spotify API", "Tailwind CSS"],
           github: "https://github.com/notlesz/yourStats-Spotify",
           demo: "https://your-stats-spotify.vercel.app",
@@ -309,6 +330,9 @@ export const dictionary = {
           title: "Flow Carousel",
           description:
             "High-performance, lightweight (~18kb), responsive, and accessible React carousel library. Supports gestures, keyboard navigation, and zero layout shifts.",
+          problem: "Existing carousels were heavy or had layout shift issues.",
+          solution:
+            "Lightweight (~18kb), accessible, and native performance solution.",
           tech: ["React", "TypeScript", "SCSS", "NPM Package"],
           github: "https://github.com/notlesz/flow-carousel",
           demo: "https://flow-carousel.vercel.app",

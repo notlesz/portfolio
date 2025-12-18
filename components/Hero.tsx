@@ -44,8 +44,14 @@ export default function Hero() {
             </span>
           </h1>
 
+          <div className="mb-8">
+            <span className="px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary font-mono text-sm font-bold inline-block">
+              {t.hero.tagline}
+            </span>
+          </div>
+
           <p className="text-xl md:text-2xl text-text-secondary leading-relaxed mb-8 max-w-2xl mx-auto md:mx-0">
-            {t.hero.role}.{t.hero.description}
+            {t.hero.role}.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
