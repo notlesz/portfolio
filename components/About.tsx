@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
+
 import { Code2, Cpu, Globe } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { dictionary } from "@/data/locales";
@@ -33,34 +33,13 @@ export default function About() {
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row items-center gap-12 mb-20">
           <motion.div
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            className="flex-1 relative"
-          >
-            <div className="relative w-64 h-64 md:w-80 md:h-80 mx-auto">
-              <div className="absolute inset-0 bg-gradient-to-br from-primary to-accent rounded-full blur-3xl opacity-20" />
-              <div className="relative w-full h-full rounded-2xl overflow-hidden border-2 border-white/10 bg-secondary shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500">
-                <Image
-                  src="/photo.jpeg"
-                  alt="Elton Souza"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  priority
-                />
-              </div>
-            </div>
-          </motion.div>
-
-          <motion.div
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="flex-1 text-center md:text-left"
+            className="flex-1 text-center"
           >
             <h3 className="text-2xl font-bold font-heading mb-6 text-primary">
-              {t.hero.role}
+              {t.about.title}
             </h3>
             <p className="text-text-secondary text-lg leading-relaxed mb-6">
               {t.about.description1}

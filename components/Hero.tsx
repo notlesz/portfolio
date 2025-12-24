@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, Github, Linkedin, Mail } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { dictionary } from "@/data/locales";
@@ -24,31 +25,12 @@ export default function Hero() {
           transition={{ duration: 0.8 }}
           className="flex-1 text-center md:text-left"
         >
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2, duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-primary text-sm font-medium font-mono mb-6"
-          >
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
-            </span>
-            {t.hero.available}
-          </motion.div>
-
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold font-heading tracking-tight mb-6">
             {t.hero.greeting}{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">
               Elton Souza
             </span>
           </h1>
-
-          <div className="mb-8">
-            <span className="px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary font-mono text-sm font-bold inline-block">
-              {t.hero.tagline}
-            </span>
-          </div>
 
           <p className="text-xl md:text-2xl text-text-secondary leading-relaxed mb-8 max-w-2xl mx-auto md:mx-0">
             {t.hero.role}.
@@ -107,41 +89,14 @@ export default function Hero() {
         >
           <div className="relative w-full aspect-square max-w-[500px] mx-auto">
             <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full blur-3xl opacity-50 animate-pulse" />
-            <div className="relative z-10 w-full h-full rounded-3xl overflow-hidden border border-white/10 bg-white/5 backdrop-blur-sm p-4 rotate-3 hover:rotate-0 transition-transform duration-500">
-              <div className="w-full h-full bg-secondary/80 rounded-2xl flex items-center justify-center border border-white/5">
-                <code className="text-left p-6 font-mono text-sm leading-relaxed text-text-secondary">
-                  <span className="text-accent">const</span>{" "}
-                  <span className="text-primary">developer</span> = {"{"} <br />
-                  &nbsp;&nbsp;name:{" "}
-                  <span className="text-green-400">
-                    &quot;Elton Souza&quot;
-                  </span>
-                  ,<br />
-                  &nbsp;&nbsp;role:{" "}
-                  <span className="text-green-400">
-                    &quot;Software Engineer&quot;
-                  </span>
-                  ,<br />
-                  &nbsp;&nbsp;company:{" "}
-                  <span className="text-green-400">
-                    &quot;Mercado Livre&quot;
-                  </span>
-                  ,<br />
-                  &nbsp;&nbsp;skills: [<br />
-                  &nbsp;&nbsp;&nbsp;&nbsp;
-                  <span className="text-green-400">&quot;React&quot;</span>,
-                  <br />
-                  &nbsp;&nbsp;&nbsp;&nbsp;
-                  <span className="text-green-400">&quot;Next.js&quot;</span>,
-                  <br />
-                  &nbsp;&nbsp;&nbsp;&nbsp;
-                  <span className="text-green-400">&quot;TypeScript&quot;</span>
-                  <br />
-                  &nbsp;&nbsp;]
-                  <br />
-                  {"}"};
-                </code>
-              </div>
+            <div className="relative z-10 w-full h-full rounded-3xl overflow-hidden border border-white/10 bg-white/5 backdrop-blur-sm shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500">
+              <Image
+                src="/photo.jpeg"
+                alt="Elton Souza"
+                fill
+                className="object-cover"
+                priority
+              />
             </div>
           </div>
         </motion.div>

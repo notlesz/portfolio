@@ -85,7 +85,7 @@ export const dictionary = {
           role: "Frontend Engineer",
           period: "Fev/2023 – Out/2024",
           description:
-            "Desenvolvimento de produtos front-end escaláveis com foco em experiência do usuário, performance e testes automatizados para e-commerce.",
+            "Desenvolvimento de produtos front-end escaláveis com foco em experiência do usuário, performance para usuarios que utilizam o provador virtual",
           skills: [
             "React",
             "Next.js",
