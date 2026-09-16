@@ -38,9 +38,9 @@ export default function About() {
             viewport={{ once: true }}
             className="flex-1 text-center"
           >
-            <h3 className="text-2xl font-bold font-heading mb-6 text-primary">
+            <h2 className="text-3xl md:text-4xl font-bold font-heading mb-6 text-primary">
               {t.about.title}
-            </h3>
+            </h2>
             <p className="text-text-secondary text-lg leading-relaxed mb-6">
               {t.about.description1}
             </p>

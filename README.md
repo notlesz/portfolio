@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Elton Souza — Portfolio
 
-## Getting Started
+Portfolio pessoal de Elton Souza, Software Engineer focado em front-end, performance e produtos escaláveis.
 
-First, run the development server:
+**Demo:** [eltonsouza.vercel.app](https://eltonsouza.vercel.app)
+
+## Destaques
+
+- Conteúdo em português e inglês, com idioma persistido no navegador.
+- Apresentação de experiência, projetos, stack e canais de contato.
+- Metadados para SEO, `robots.txt`, sitemap e imagem de compartilhamento para redes sociais.
+- Layout responsivo, animações com Framer Motion e navegação acessível por teclado.
+
+## Stack
+
+- Next.js 16 e React 19
+- TypeScript
+- Tailwind CSS 4
+- Framer Motion
+- Lucide React
+
+## Executando localmente
+
+Pré-requisito: Node.js 20.9 ou superior e pnpm.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Comandos
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+pnpm lint
+pnpm build
+pnpm start
+```
 
-## Learn More
+## Estrutura
 
-To learn more about Next.js, take a look at the following resources:
+```text
+app/          Rotas, metadados, sitemap e imagem Open Graph
+components/   Seções e elementos de interface
+context/      Estado do idioma
+data/         Conteúdo localizado
+public/       Arquivos estáticos
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Projetos em destaque
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- [YourStats Spotify](https://github.com/notlesz/yourStats-Spotify)
+- [Flow Carousel](https://github.com/notlesz/flow-carousel)
 
-## Deploy on Vercel
+## Licença
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Este projeto é de uso pessoal. Todos os direitos reservados.

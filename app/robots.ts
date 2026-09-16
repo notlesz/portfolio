@@ -1,13 +1,12 @@
 import { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = "https://elton-souza.com"; // Replace with your actual domain
+  const baseUrl = "https://eltonsouza.vercel.app";
 
   return {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: "/private/",
     },
     sitemap: `${baseUrl}/sitemap.xml`,
   };

@@ -19,6 +19,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://eltonsouza.vercel.app"),
   title: {
     default: "Elton Souza | Software Engineer",
     template: "%s | Elton Souza",
@@ -40,11 +41,19 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://elton-souza.com",
+    url: "https://eltonsouza.vercel.app",
     title: "Elton Souza | Software Engineer",
     description:
       "Portfolio of Elton Souza, a Software Engineer focused on Front-end, scalability and performance.",
     siteName: "Elton Souza Portfolio",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Elton Souza — Software Engineer",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
@@ -52,6 +61,7 @@ export const metadata: Metadata = {
     description:
       "Portfolio of Elton Souza, a Software Engineer focused on Front-end, scalability and performance.",
     creator: "@eltossouza",
+    images: ["/opengraph-image"],
   },
   robots: {
     index: true,
@@ -73,7 +83,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="pt-BR"
       className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
       <body

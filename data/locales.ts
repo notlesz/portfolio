@@ -7,6 +7,8 @@ export const dictionary = {
       stack: "Stack",
       contact: "Contato",
       hireMe: "Contrate-me",
+      openMenu: "Abrir menu de navegação",
+      closeMenu: "Fechar menu de navegação",
     },
     hero: {
       available: "Disponível para novos projetos",
@@ -121,6 +123,8 @@ export const dictionary = {
       viewAll: "Ver todos os projetos no GitHub",
       code: "Código",
       demo: "Live Demo",
+      problem: "Problema:",
+      solution: "Solução:",
       readCaseStudy: "Ver detalhes",
       items: [
         {
@@ -197,6 +201,8 @@ export const dictionary = {
       stack: "Stack",
       contact: "Contact",
       hireMe: "Hire Me",
+      openMenu: "Open navigation menu",
+      closeMenu: "Close navigation menu",
     },
     hero: {
       available: "Available for new projects",
@@ -311,6 +317,8 @@ export const dictionary = {
       viewAll: "View all projects on GitHub",
       code: "Code",
       demo: "Live Demo",
+      problem: "Problem:",
+      solution: "Solution:",
       readCaseStudy: "View details",
       items: [
         {

@@ -21,6 +21,8 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     const savedLang = localStorage.getItem("language") as Language;
     if (savedLang) {
       if (savedLang !== language) {
+        // The persisted preference is only available after hydration.
+        // eslint-disable-next-line react-hooks/set-state-in-effect
         setLanguage(savedLang);
       }
     } else {
@@ -31,6 +33,10 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = language === "pt" ? "pt-BR" : "en";
+  }, [language]);
 
   const handleSetLanguage = (lang: Language) => {
     setLanguage(lang);

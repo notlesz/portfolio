@@ -60,6 +60,7 @@ export default function Hero() {
               href="https://github.com/notlesz"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="GitHub de Elton Souza"
               className="hover:text-primary transition-colors transform hover:scale-110 duration-200"
             >
               <Github size={24} />
@@ -68,12 +69,14 @@ export default function Hero() {
               href="https://www.linkedin.com/in/elton-souza-br/"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="LinkedIn de Elton Souza"
               className="hover:text-primary transition-colors transform hover:scale-110 duration-200"
             >
               <Linkedin size={24} />
             </a>
             <a
               href="mailto:elton.souza1515@gmail.com"
+              aria-label="Enviar e-mail para Elton Souza"
               className="hover:text-primary transition-colors transform hover:scale-110 duration-200"
             >
               <Mail size={24} />

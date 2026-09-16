@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import { ExternalLink, Github, Folder } from "lucide-react";
-import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
 import { dictionary } from "@/data/locales";
 
@@ -69,7 +68,7 @@ export default function Projects() {
                 {project.problem && (
                   <div className="mb-4">
                     <h4 className="text-sm font-bold text-accent mb-1">
-                      Problem:
+                      {t.projects.problem}
                     </h4>
                     <p className="text-text-secondary text-sm">
                       {project.problem}
@@ -80,7 +79,7 @@ export default function Projects() {
                 {project.solution && (
                   <div className="mb-6">
                     <h4 className="text-sm font-bold text-primary mb-1">
-                      Solution:
+                      {t.projects.solution}
                     </h4>
                     <p className="text-text-secondary text-sm">
                       {project.solution}
@@ -90,24 +89,26 @@ export default function Projects() {
 
                 <div className="flex items-center gap-4 mt-auto">
                   {project.github && (
-                    <Link
+                    <a
                       href={project.github}
                       target="_blank"
+                      rel="noopener noreferrer"
                       className="flex items-center gap-2 text-sm text-text hover:text-primary transition-colors"
                     >
                       <Github size={16} />
                       {t.projects.code}
-                    </Link>
+                    </a>
                   )}
                   {project.demo && (
-                    <Link
+                    <a
                       href={project.demo}
                       target="_blank"
+                      rel="noopener noreferrer"
                       className="flex items-center gap-2 text-sm text-text hover:text-primary transition-colors"
                     >
                       <ExternalLink size={16} />
                       {t.projects.demo}
-                    </Link>
+                    </a>
                   )}
                 </div>
               </div>
@@ -116,14 +117,15 @@ export default function Projects() {
         </div>
 
         <div className="text-center mt-12">
-          <Link
+          <a
             href="https://github.com/notlesz"
             target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-secondary border border-white/10 rounded-lg hover:bg-white/5 transition-colors text-text"
           >
             <Github size={20} />
             {t.projects.viewAll}
-          </Link>
+          </a>
         </div>
       </div>
     </section>
